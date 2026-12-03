@@ -1,22 +1,12 @@
-<section id="contact" class="contact">
-<!-- QUOTE REQUEST FORM -->
 
 <!-- QUOTE REQUEST FORM -->
-
 <section id="quote-form" class="quote-section">
 
-    <!-- INSERT YOUR COMPLETE QUOTE FORM CODE HERE -->
+    <div class="quote-container">
 
-</section>
+        <div class="quote-intro">
 
-
-<!-- CONTACT SECTION -->
-
-    <h2>Contact Us</h2>
-
-    <!-- KEEP YOUR EXISTING CONTACT INFORMATION HERE -->
-
-</section>
+            <h2>Request a Quote</h2>
 
             <p>
                 Need electrical or plumbing maintenance?
@@ -49,78 +39,47 @@
 
         <form
             class="quote-form"
-            action="https://formsubmit.co/your/lon_daly@hotmail.com"
+            action="https://formsubmit.co/lon_daly@hotmail.com"
             method="POST"
         >
 
-            <input
-                type="hidden"
-                name="_subject"
-                value="New WireWizard Quote Request"
-            >
+            <input type="hidden" name="_subject"
+                   value="New WireWizard Quote Request">
 
-            <input
-                type="hidden"
-                name="_template"
-                value="table"
-            >
+            <input type="hidden" name="_template" value="table">
 
-            <input
-                type="hidden"
-                name="_captcha"
-                value="true"
-            >
+            <input type="hidden" name="_captcha" value="true">
 
             <h3>Tell Us About Your Project</h3>
 
             <div class="form-group">
                 <label for="customer-name">Full Name *</label>
-
-                <input
-                    type="text"
-                    id="customer-name"
-                    name="Customer Name"
-                    placeholder="Enter your full name"
-                    required
-                >
+                <input type="text" id="customer-name"
+                       name="Customer Name"
+                       placeholder="Enter your full name" required>
             </div>
 
             <div class="form-row">
 
                 <div class="form-group">
                     <label for="customer-phone">Phone Number *</label>
-
-                    <input
-                        type="tel"
-                        id="customer-phone"
-                        name="Phone Number"
-                        placeholder="868-XXX-XXXX"
-                        required
-                    >
+                    <input type="tel" id="customer-phone"
+                           name="Phone Number"
+                           placeholder="868-XXX-XXXX" required>
                 </div>
 
                 <div class="form-group">
                     <label for="customer-email">Email Address *</label>
-
-                    <input
-                        type="email"
-                        id="customer-email"
-                        name="Email Address"
-                        placeholder="Enter your email"
-                        required
-                    >
+                    <input type="email" id="customer-email"
+                           name="Email Address"
+                           placeholder="Enter your email" required>
                 </div>
 
             </div>
 
             <div class="form-group">
                 <label for="service-type">Service Required *</label>
-
-                <select
-                    id="service-type"
-                    name="Service Required"
-                    required
-                >
+                <select id="service-type" name="Service Required" required>
                     <option value="">Select a service</option>
                     <option>Electrical Installation</option>
                     <option>Electrical Repairs</option>
@@ -135,11 +94,7 @@
 
             <div class="form-group">
                 <label for="property-type">Property Type</label>
-
-                <select
-                    id="property-type"
-                    name="Property Type"
-                >
+                <select id="property-type" name="Property Type">
                     <option value="">Select property type</option>
                     <option>Residential</option>
                     <option>Commercial</option>
@@ -150,28 +105,20 @@
 
             <div class="form-group">
                 <label for="service-location">Service Location *</label>
-
-                <input
-                    type="text"
-                    id="service-location"
-                    name="Service Location"
-                    placeholder="Town or area"
-                    required
-                >
+                <input type="text" id="service-location"
+                       name="Service Location"
+                       placeholder="Town or area" required>
             </div>
 
             <div class="form-group">
                 <label for="service-description">
                     Describe the Problem or Work Required *
                 </label>
-
-                <textarea
-                    id="service-description"
-                    name="Work Description"
-                    rows="5"
-                    placeholder="Tell us what you need help with..."
-                    required
-                ></textarea>
+                <textarea id="service-description"
+                          name="Work Description"
+                          rows="5"
+                          placeholder="Tell us what you need help with..."
+                          required></textarea>
             </div>
 
             <button type="submit" class="quote-submit">
@@ -190,3 +137,14 @@
     </div>
 
 </section>
+
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
+
+    <h2>Contact Us</h2>
+
+    <!-- KEEP YOUR EXISTING CONTACT INFORMATION HERE -->
+
+</section>
+
